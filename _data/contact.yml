@@ -16,11 +16,12 @@
 
 - type: Telegram
   icon: "fab fa-telegram"
-  link: "https://t.me/lookatthisgraph"
+  url: "https://t.me/lookatthisgraph"
 
 - type: QRZ
   icon: "fa-solid fa-walkie-talkie"
-  glink: "https://www.qrz.com/db/KM7IEQ"
+  url: "https://www.qrz.com/db/KM7IEQ"
+
 # Uncomment and complete the url below to enable more contact options
 #
 # - type: mastodon

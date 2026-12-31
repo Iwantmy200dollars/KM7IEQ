@@ -1,1 +1,17 @@
+Template
 
+---
+title: ""
+date: YYYY-MM-DD
+categories: ["Ham Radio", "Equipment"]
+tags: ["ham", "radio", "setup"]
+author: "Joe Impinna"
+layout: post
+excerpt: "Summary for a headline"
+---
+
+My ham radio journey started when I decided to get licensed. After studying for months...
+
+## Equipment Setup
+
+First, I needed to choose the right transceiver...

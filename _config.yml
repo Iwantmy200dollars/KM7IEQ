@@ -235,3 +235,9 @@ jekyll-archives:
   permalinks:
     tag: /tags/:name/
     category: /categories/:name/
+theme: jekyll-theme-minimal
+title: Joe Impinna's homepage
+description: Bookmark this to keep an eye on my project updates!
+url: "https://iwantmy200dollars.github.io"
+baseurl: "/KM7IEQ"
+timezone: America/Phoenix

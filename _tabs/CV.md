@@ -1,4 +1,10 @@
-## Joseph Impinna - Cyber Security Leader
+---
+layout: categories
+icon: fas fa-stream
+order: 2
+---
+
+# Joseph Impinna - Cyber Security Leader
 
 ## Executive Summary
 

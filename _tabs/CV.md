@@ -1,5 +1,5 @@
 ---
-layout: CV
+title: CV
 icon: fas fa-stream
 order: 2
 ---

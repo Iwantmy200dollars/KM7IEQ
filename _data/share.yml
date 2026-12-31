@@ -10,17 +10,12 @@ platforms:
     icon: "fab fa-facebook-square"
     link: "https://www.facebook.com/joeimp"
 
-  - type: Telegram
-    icon: "fab fa-telegram"
-    link: "https://t.me/lookatthisgraph"
-
   - type: Linkedin
     icon: "fab fa-linkedin"
     link: "https://www.linkedin.com/feed/?shareActive=true&shareUrl=URL"
-    
+
   # Uncomment below if you need to.
   #
-
   #
   # - type: Weibo
   #   icon: "fab fa-weibo"

@@ -23,8 +23,8 @@ description: >- # used by seo meta and the atom feed
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: "https://iwantmy200dollars.github.io"
-baseurl: "/KM7IEQ"
+url: "https://km7ieq.com"
+baseurl: ""
 github:
   username: Iwantmy200dollars # change to your GitHub username
 
@@ -235,8 +235,3 @@ jekyll-archives:
   permalinks:
     tag: /tags/:name/
     category: /categories/:name/
-title: Joe Impinna's homepage
-description: Bookmark this to keep an eye on my project updates!
-url: "https://iwantmy200dollars.github.io"
-baseurl: "/KM7IEQ"
-timezone: America/Phoenix

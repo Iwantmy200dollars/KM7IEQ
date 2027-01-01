@@ -1,6 +1,6 @@
 ---
 title: CV
-icon: fas fa-stream
+icon: fas fa-file
 order: 2
 ---
 
